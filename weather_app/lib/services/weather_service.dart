@@ -8,7 +8,7 @@ class WeatherService {
   // --- IMPORTANT ---
   // Replace "YOUR_API_KEY_HERE" with your actual OpenWeatherMap API key.
   // To get a key, sign up for a free account at: https://openweathermap.org/appid
-  static const String _apiKey = "ea7febb8f528b0e7e25bf708d54f7182";
+  static const String _apiKey = "";
   static const String _baseUrl = "https://api.openweathermap.org/data/2.5/weather";
 
   static Future<Weather> getWeather(String city) async {
